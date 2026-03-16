@@ -1,0 +1,10 @@
+transformers>=4.50.0
+datasets
+bitsandbytes>=0.46.1
+trl
+peft
+num2words
+Pillow
+torch
+huggingface_hub
+python-dotenv

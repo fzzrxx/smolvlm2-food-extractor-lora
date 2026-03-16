@@ -1,0 +1,25 @@
+# Environment
+.env
+
+# Model outputs & checkpoints
+outputs/
+smolvlm2-500m-FoodExtract-Vision-v1-VIDEO/
+gemma-3n-FoodExtract-Vision-v1/
+*.safetensors
+*.bin
+checkpoint-*/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Misc
+.DS_Store
